@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Refund Policy",
+    "content": "Customers can request a refund within 7 days of delivery if the product is damaged, defective, or not as described. Refund requests must include the order ID and supporting evidence such as images."
+  },
+  {
+    "title": "Delivery Delay",
+    "content": "Standard delivery usually takes 3 to 7 business days. If your shipment is delayed beyond this window, our support team can check the courier status and share updated timelines."
+  },
+  {
+    "title": "Order Cancellation",
+    "content": "Orders can be cancelled before dispatch. Once dispatched, cancellation is not guaranteed and customers should request a return after delivery if eligible."
+  },
+  {
+    "title": "Warranty Policy",
+    "content": "Eligible electronics include a 6-month limited warranty covering manufacturing defects. Physical damage, liquid damage, and unauthorized repairs are not covered."
+  },
+  {
+    "title": "Replacement Policy",
+    "content": "Replacement requests are accepted within 5 days of delivery for wrong, missing, or defective items, subject to stock availability and verification."
+  }
+]
